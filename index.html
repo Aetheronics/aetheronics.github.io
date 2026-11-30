@@ -1,16 +1,304 @@
-<!doctype html>
-<html lang="<!-- figma:lang -->">
-  <head>
-    <!-- figma:head-start -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title><!-- figma:title --></title>
-    <!-- figma:head-end -->
-  </head>
-  <body>
-    <!-- figma:body-start -->
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-    <!-- figma:body-end -->
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aetheronics — Radiowave-powered, field-native electronics</title>
+<meta name="description" content="Aetheronics develops radiowave-powered, field-native electronics. Guided electromagnetic fields; atmospheric plasma as the active junction."/>
+<link rel="icon" type="image/png" href="/public/favicon.png"/>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;600&family=Syne:wght@500;600&display=swap');
+
+:root{--ink:#06100a;--paper:#edf1e8;--acid:#c9ff43;--mint:#7dffad;font-family:Manrope,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--ink)}body{margin:0;overflow-x:hidden;background:var(--paper);color:var(--ink)}a{color:inherit;text-decoration:none}.waves{position:absolute;inset:0;width:100%;height:100%}.intro{position:fixed;z-index:100;inset:0;display:grid;place-items:center;background:#020604;transition:.7s;overflow:hidden}.intro.hide{opacity:0;visibility:hidden}.intro>div{z-index:2;display:grid;place-items:center;gap:1.5rem}.intro img{width:clamp(9rem,16vw,13rem)}.intro small,.eyebrow{font:10px DM Mono;letter-spacing:.2em}.intro small{color:#aab5ad}header{position:fixed;z-index:50;top:0;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;width:100%;height:76px;padding:0 3vw;color:white;background:#031008c9;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff20}.brand{display:flex;align-items:center;gap:10px;font:600 12px Syne;letter-spacing:.1em}.brand img{width:31px}nav{display:flex;gap:36px;font-size:12px}.talk{justify-self:end;font-size:12px}.menu{display:none}.hero{position:relative;min-height:100svh;overflow:hidden;color:white;background:radial-gradient(circle at 77% 50%,#1f583b66,transparent 24%),#020805}.heroCopy{position:absolute;z-index:3;top:25%;left:6vw}.hero h1,.thesis h2,.materials h2,.future h2,.contact h2{margin:0;font:500 clamp(4rem,9vw,9rem)/.84 Syne;letter-spacing:-.075em}.hero em,h2 em{color:var(--acid);font-style:normal}.heroCopy>p:nth-of-type(2){max-width:31rem;color:#edf1e8aa;font-size:18px;line-height:1.6}.heroCopy>a{display:inline-block;margin-top:15px;padding-bottom:7px;border-bottom:1px solid #ffffff77;font-size:13px}.mark{position:absolute;z-index:2;right:8vw;top:42%;width:clamp(8rem,16vw,16rem)}.mark img{width:100%}.status{position:absolute;bottom:32px;left:3vw;color:var(--mint);font:10px DM Mono;letter-spacing:.15em}.thesis{display:grid;grid-template-columns:10% 1fr 24%;gap:4vw;align-items:center;min-height:100svh;padding:9rem 5vw;background:var(--acid)}.thesis>b{align-self:start;font:10px DM Mono}.thesis h2{font-size:clamp(3rem,5.5vw,6rem);line-height:.98}.thesis i{color:#07100b55;font-style:normal}.thesis>p{align-self:end;line-height:1.7}.device{color:white;background:var(--ink)}.stage{position:relative;min-height:100svh;overflow:hidden;background:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:80px 80px}.stageTitle{position:absolute;z-index:3;top:8rem;left:5vw;max-width:38rem}.stage h2,.details h2{margin:0;font:500 clamp(2.7rem,5vw,5rem)/.98 Syne;letter-spacing:-.06em}.model{position:absolute;inset:4rem 0 0}.model canvas{width:100%;height:100%;display:block}.power{position:absolute;z-index:4;right:3vw;bottom:3rem;padding:16px 20px;color:#aaa;background:#020806cc;border:1px solid #ffffff33;font:10px DM Mono;letter-spacing:.12em}.power b{margin-left:40px}.power.on{color:var(--mint);border-color:#7dffad66}.details{display:grid;grid-template-columns:1fr 1.2fr;gap:8vw;padding:9rem 5vw}.details>div>p:last-child{max-width:32rem;color:#ffffff88;line-height:1.8}.specs{display:grid;grid-template-columns:1fr 1fr}.specs article{display:flex;min-height:180px;flex-direction:column;justify-content:space-between;padding:22px;border:1px solid #ffffff22}.specs small{font:10px DM Mono;color:#ffffff77}.specs strong{font:500 clamp(1.5rem,2.7vw,3rem) Syne}.materials{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;padding:9rem 5vw}.materials>div{grid-row:span 3}.materials h2{font-size:clamp(3rem,5vw,5rem)}.materials article{display:grid;grid-template-columns:50px 1fr;gap:20px;padding:2.2rem 0;border-top:1px solid #07100b33}.materials article>b{font:10px DM Mono}.materials h3{margin:0;font:500 2.3rem Syne}.materials article p{color:#07100b99}.future{min-height:100svh;padding:15vh 7vw;color:white;background:radial-gradient(circle at 78% 50%,#c9ff43 0,#246c40 8%,#07100b 30%,transparent 48%),#020604}.future h2{font-size:clamp(4rem,8vw,8rem)}.future>p:last-child{max-width:30rem;color:#ffffff88;line-height:1.8}.contact{position:relative;padding:9rem 5vw;background:var(--acid)}.contact h2{max-width:70rem}.contact>a{display:grid;place-items:center;width:190px;height:190px;margin:4rem 0 0 auto;color:white;background:var(--ink);border-radius:50%;font-size:13px}footer{display:flex;justify-content:space-between;padding:2rem 3vw;color:#ffffff77;background:var(--ink);font:10px DM Mono;letter-spacing:.1em}
+@media(max-width:800px){header{grid-template-columns:1fr auto;padding:0 20px}.talk{display:none}.menu{display:block;color:white;background:none;border:0;font:10px DM Mono}nav{position:absolute;top:76px;left:0;display:none;width:100%;flex-direction:column;padding:25px;background:var(--ink)}nav.open{display:flex}.heroCopy{left:22px;width:calc(100% - 44px)}.hero h1{font-size:clamp(3.6rem,16vw,7rem)}.mark{right:20px;top:auto;bottom:70px;width:90px}.thesis,.details,.materials{grid-template-columns:1fr;padding:7rem 22px}.thesis{min-height:auto}.stageTitle{left:22px;right:22px}.model{inset:10rem -35% 4rem}.power{left:22px;right:22px}.materials>div{grid-row:auto}.future{padding:8rem 22px}.contact{padding:7rem 22px}footer span:nth-child(2){display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.heroCopy{transform:translateY(calc(var(--view,0) * -7rem));opacity:calc(1.35 - var(--view,0));will-change:transform,opacity}.mark{transform:translateY(calc(var(--view,0) * 5rem)) rotate(calc(var(--view,0) * 35deg));will-change:transform}.thesis>div{transform:translateX(calc((.45 - var(--view,0)) * 8vw));will-change:transform}.future h2{transform:translateX(calc((.55 - var(--view,0)) * 12vw));will-change:transform}.contact h2{transform:scale(calc(.88 + var(--view,0) * .12));transform-origin:left center}
+.stage{height:320vh;min-height:0;background-color:#06100a}.model{position:sticky;top:0;height:100vh;inset:auto;z-index:1}.stageTitle{position:sticky;top:8rem;height:0;transition:opacity .4s;opacity:calc(1 - var(--progress,0) * 4);will-change:opacity}.chapter{position:absolute;z-index:3;width:min(27rem,36vw);padding:1.4rem;color:white;background:#031008c9;border-left:2px solid var(--mint);backdrop-filter:blur(14px);opacity:0;transform:translateY(3rem);transition:opacity .15s,transform .15s;pointer-events:none}.chapter small{display:block;margin-bottom:1rem;color:var(--mint);font:10px DM Mono;letter-spacing:.16em}.chapter strong{display:block;font:500 clamp(1.8rem,3vw,3.2rem)/1 Syne;letter-spacing:-.05em}.chapter p{margin-bottom:0;color:#ffffff88;line-height:1.6}.chapterA{top:102vh;left:7vw}.chapterB{top:188vh;right:7vw}.chapterC{top:272vh;left:7vw}.chapterA{opacity:clamp(0,calc((var(--progress) - .18) * 8),1)}.chapterB{opacity:clamp(0,calc((var(--progress) - .48) * 8),1)}.chapterC{opacity:clamp(0,calc((var(--progress) - .78) * 8),1)}.progressRail{position:sticky;z-index:4;top:50%;left:calc(100% - 2.8rem);width:1px;height:28vh;background:#ffffff28}.progressRail i{display:block;width:1px;height:calc(var(--progress,0) * 100%);background:var(--mint);box-shadow:0 0 12px var(--mint)}.progressRail span{position:absolute;top:calc(100% + 1rem);right:-.4rem;white-space:nowrap;color:#ffffff66;font:9px DM Mono;letter-spacing:.14em;writing-mode:vertical-rl}.power{position:sticky;z-index:5;top:calc(100vh - 5.5rem);float:right;margin-right:3vw;transform:translateY(-1rem);will-change:transform}.details{position:relative;z-index:5}.details:before{position:absolute;inset:0;content:"";pointer-events:none;background:radial-gradient(circle at 70% 0,#1b563566,transparent 35%)}
+@media(max-width:800px){.heroCopy,.mark,.thesis>div,.future h2,.contact h2{transform:none}.stage{height:300vh}.model{inset:auto;height:100vh}.stageTitle{left:22px;right:22px}.chapter{width:calc(100% - 44px);left:22px!important;right:auto!important}.chapterA{top:98vh}.chapterB{top:182vh}.chapterC{top:264vh}.progressRail{left:calc(100% - 1.4rem)}.power{left:auto;right:auto;width:calc(100% - 44px);margin:0 22px;float:none}}
+@media(prefers-reduced-motion:reduce){.heroCopy,.mark,.thesis>div,.future h2,.contact h2{transform:none!important;opacity:1!important}.stage{height:100vh}.chapter,.progressRail{display:none}.model{position:absolute}.stageTitle{position:absolute;opacity:1}.power{position:absolute;top:auto;bottom:2rem}}
+
+.model{width:100%;height:100%;}
+.model canvas{display:block;width:100%!important;height:100%!important;}
+.power{cursor:pointer;border:1px solid #ffffff40;background:#031008c9;color:#fff;padding:.85rem 1.2rem;font:11px DM Mono;letter-spacing:.12em;backdrop-filter:blur(12px);}
+.power.on{border-color:var(--mint);color:var(--mint);box-shadow:0 0 24px #7dffad33;}
+.power b{margin-left:.5rem;}
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem;}
+.specs article{padding:1rem;border:1px solid #ffffff18;background:#03100866;}
+.specs small{display:block;color:#7dffad;font:10px DM Mono;letter-spacing:.14em;margin-bottom:.4rem;}
+.specs strong{font:500 1.1rem Syne;}
+.materials{padding:8rem 5vw;background:var(--paper);}
+.materials>div{margin-bottom:3rem;}
+.materials article{display:grid;grid-template-columns:auto 1fr;gap:1.5rem;padding:2rem 0;border-top:1px solid #06100a22;}
+.materials b{font:10px DM Mono;letter-spacing:.16em;}
+.materials h3{margin:0 0 .5rem;font:500 1.6rem Syne;}
+.future{min-height:80svh;padding:8rem 5vw;background:#020805;color:#fff;display:grid;align-content:center;}
+.contact{padding:8rem 5vw;background:var(--acid);}
+.contact a{display:inline-block;margin-top:1.5rem;font-size:1.1rem;border-bottom:1px solid #06100a66;padding-bottom:4px;}
+footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.5rem 3vw;background:#020805;color:#edf1e888;font:10px DM Mono;letter-spacing:.12em;}
+@media(max-width:800px){nav{display:none}nav.open{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:#031008f0;padding:1.5rem;gap:1rem}.menu{display:block;background:none;border:0;color:#fff;font:11px DM Mono;cursor:pointer;justify-self:end}.talk{display:none}.specs{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="intro" id="intro">
+  <canvas class="waves" id="introWaves" aria-hidden="true"></canvas>
+  <div id="introMark">
+    <img src="/public/brand/aetheronics-logo.png" alt="Aetheronics"/>
+    <small>FIELD INITIALIZED</small>
+  </div>
+</div>
+<header>
+  <a class="brand" href="#top"><img src="/public/brand/aetheronics-logo.png" alt=""/>AETHERONICS</a>
+  <nav id="nav">
+    <a href="#thesis">Thesis</a>
+    <a href="#device">Device</a>
+    <a href="#materials">Materials</a>
+  </nav>
+  <a class="talk" href="mailto:aetheronics@outlook.com">Start a conversation ↗</a>
+  <button class="menu" id="menuBtn" type="button">MENU</button>
+</header>
+<main>
+  <section class="hero" id="top">
+    <canvas class="waves" id="heroWaves" aria-hidden="true"></canvas>
+    <div class="heroCopy">
+      <p class="eyebrow">A NEW PHYSICAL SUBSTRATE / 2026</p>
+      <h1>The field<br/><em>is the circuit.</em></h1>
+      <p>We are reinventing electronics with devices powered and gated by radiowaves—not charge, not photons.</p>
+      <a href="#device">Meet the radiotransistor ↗</a>
+    </div>
+    <div class="mark" id="heroMark"><img src="/public/brand/aetheronics-logo.png" alt=""/></div>
+    <small class="status">● FIELD SIGNAL / ACTIVE</small>
+  </section>
+  <section class="thesis" id="thesis">
+    <b>01 / THESIS</b>
+    <div>
+      <p class="eyebrow">A THIRD WAY FORWARD</p>
+      <h2>Electronics moved <i>charge.</i><br/>Photonics moved <i>light.</i><br/>Radionics moves <em>the field.</em></h2>
+    </div>
+    <p>Frequency becomes a native degree of freedom. Atmospheric plasma becomes the junction. Guided electromagnetic fields carry both energy and information.</p>
+  </section>
+  <section class="device" id="device">
+    <div class="stage" id="stage">
+      <div class="stageTitle">
+        <p class="eyebrow">02 / THE RADIOTRANSISTOR</p>
+        <h2>A BC547, rewritten in horns and plasma.</h2>
+      </div>
+      <div class="model" id="model"></div>
+      <div class="chapter chapterA">
+        <small>01 / FIELD ARCHITECTURE</small>
+        <strong>Follow the signal.</strong>
+        <p>Radiowaves enter through the source horn and converge on the active volume.</p>
+      </div>
+      <div class="chapter chapterB">
+        <small>02 / ACTIVE JUNCTION</small>
+        <strong>0.3 mm of plasma.</strong>
+        <p>A nanosecond gate pulse turns atmosphere into a conductive RF junction.</p>
+      </div>
+      <div class="chapter chapterC">
+        <small>03 / TRANSMISSION</small>
+        <strong>Signal, released.</strong>
+        <p>The gated field exits through the drain with insertion loss below 1 dB.</p>
+      </div>
+      <div class="progressRail"><i id="railFill"></i><span>SCROLL / DEVICE STUDY</span></div>
+      <button class="power on" id="powerBtn" type="button">● PLASMA IGNITED <b>ON</b></button>
+    </div>
+    <div class="details">
+      <div>
+        <p class="eyebrow">FIELD-NATIVE SWITCHING</p>
+        <h2>Geometry replaces the silicon die.</h2>
+        <p>The emitter becomes a source horn. The collector becomes a drain horn. A tungsten needle creates a 0.3 mm atmospheric plasma volume in nanoseconds.</p>
+      </div>
+      <div class="specs">
+        <article><small>BAND</small><strong>5.0–7.0 GHz</strong></article>
+        <article><small>GATE DRIVE</small><strong>1.0–1.5 kV</strong></article>
+        <article><small>MICRO-GAP</small><strong>0.3 mm</strong></article>
+        <article><small>RF POWER</small><strong>10–25 W</strong></article>
+      </div>
+    </div>
+  </section>
+  <section class="materials" id="materials">
+    <div>
+      <p class="eyebrow">03 / ENGINEERED FOR THE FIELD</p>
+      <h2>Three elements.<br/>One new architecture.</h2>
+    </div>
+    <article><b>01</b><div><h3>Guided radiowaves</h3><p>Precision silver-plated horn geometry carries signal and power through C-band.</p></div></article>
+    <article><b>02</b><div><h3>Plasma junction</h3><p>The active medium exists only when the gate asks it to.</p></div></article>
+    <article><b>03</b><div><h3>Sealed atmosphere</h3><p>Argon or Ar–N₂ at one atmosphere. No device vacuum.</p></div></article>
+  </section>
+  <section class="future">
+    <p class="eyebrow">04 / THE NEXT SUBSTRATE</p>
+    <h2>Shape it.<br/>Gate it.<br/><em>Compute with it.</em></h2>
+    <p>The same architecture scales from C-band through millimeter-wave. We’re building the first family of field-native devices now.</p>
+  </section>
+  <section class="contact">
+    <p class="eyebrow">05 / WORK WITH US</p>
+    <h2>Let’s build beyond silicon.</h2>
+    <a href="mailto:aetheronics@outlook.com">Start a conversation ↗</a>
+  </section>
+</main>
+<footer>
+  <span>AETHERONICS</span>
+  <span>RADIOWAVE-POWERED / FIELD-NATIVE</span>
+  <span>© 2026</span>
+</footer>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { STLLoader } from 'three/addons/loaders/STLLoader.js';
+
+const colors = ['#4CAF50','#E53935','#29B6F6','#FDD835'];
+const angles = [[-.96,-.52],[-.48,-.04],[.04,.48],[.52,.96]].map(a => a.map(v => v * Math.PI));
+
+function attachWaves(canvas, originEl, burst = false) {
+  const x = canvas.getContext('2d');
+  let raf = 0, start = performance.now(), last = start;
+  const size = () => {
+    const d = Math.min(devicePixelRatio, 2);
+    canvas.width = canvas.clientWidth * d;
+    canvas.height = canvas.clientHeight * d;
+    x.setTransform(d, 0, 0, d, 0, 0);
+  };
+  const ro = new ResizeObserver(size);
+  ro.observe(canvas);
+  size();
+  const draw = (t) => {
+    x.clearRect(0, 0, canvas.clientWidth, canvas.clientHeight);
+    const cr = canvas.getBoundingClientRect();
+    const r = originEl?.getBoundingClientRect();
+    const cx = r ? r.left + r.width / 2 - cr.left : cr.width / 2;
+    const cy = r ? r.top + r.height / 2 - cr.top : cr.height / 2;
+    const max = Math.hypot(cr.width, cr.height) * .72;
+    if (!burst && t - last > 1450) last = t;
+    const bases = burst ? [start] : Array.from({ length: 5 }, (_, i) => last - i * 1450);
+    bases.forEach(b => {
+      const u = (t - b) / (burst ? 2400 : 5200);
+      if (u < 0 || u > 1) return;
+      angles.forEach((a, j) => {
+        for (let k = 0; k < 5; k++) {
+          const q = Math.max(0, (u - k * .055) / (1 - k * .055));
+          if (!q) continue;
+          x.beginPath();
+          for (let n = 0; n <= 40; n++) {
+            const p = n / 40, an = a[0] + (a[1] - a[0]) * p;
+            const rr = 12 + (1 - Math.pow(1 - u, 2.6)) * max + k * 14 + Math.sin(an * 5 + t * .0018) * 5;
+            x[n ? 'lineTo' : 'moveTo'](cx + Math.cos(an) * rr, cy + Math.sin(an) * rr);
+          }
+          x.strokeStyle = colors[j];
+          x.globalAlpha = (1 - q) * (burst ? 1 : .28);
+          x.lineWidth = Math.max(1, 3.5 - q * 2.3);
+          x.stroke();
+        }
+      });
+    });
+    x.globalAlpha = 1;
+    raf = requestAnimationFrame(draw);
+  };
+  raf = requestAnimationFrame(draw);
+}
+
+// Intro
+const intro = document.getElementById('intro');
+attachWaves(document.getElementById('introWaves'), document.getElementById('introMark'), true);
+setTimeout(() => intro.classList.add('hide'), 2600);
+
+// Hero waves
+attachWaves(document.getElementById('heroWaves'), document.getElementById('heroMark'), false);
+
+// Menu
+document.getElementById('menuBtn').onclick = () => document.getElementById('nav').classList.toggle('open');
+
+// Scroll view parallax
+addEventListener('scroll', () => {
+  document.querySelectorAll('.hero,.thesis,.future,.contact').forEach(el => {
+    const r = el.getBoundingClientRect();
+    const p = Math.max(0, Math.min(1, (innerHeight - r.top) / (innerHeight + r.height)));
+    el.style.setProperty('--view', String(p));
+  });
+}, { passive: true });
+
+// Power / plasma toggle
+let plasmaOn = true;
+const powerBtn = document.getElementById('powerBtn');
+let setEmissive = () => {};
+powerBtn.onclick = () => {
+  plasmaOn = !plasmaOn;
+  powerBtn.classList.toggle('on', plasmaOn);
+  powerBtn.innerHTML = plasmaOn
+    ? '● PLASMA IGNITED <b>ON</b>'
+    : '● GATE EXTINGUISHED <b>OFF</b>';
+  setEmissive();
+};
+
+// Three.js model
+const el = document.getElementById('model');
+const stage = document.getElementById('stage');
+const scene = new THREE.Scene();
+const cam = new THREE.PerspectiveCamera(32, 1, .1, 100);
+cam.position.z = 7;
+const ren = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+ren.setPixelRatio(Math.min(devicePixelRatio, 2));
+el.appendChild(ren.domElement);
+const g = new THREE.Group();
+g.rotation.set(-.3, -.4, 0);
+scene.add(g);
+scene.add(new THREE.AmbientLight(0x314039, 3));
+[[0xf1ffb5, 3, 4, 5], [0x53ffb8, -4, 1, -2], [0x6677ff, 2, -3, 1]].forEach(a => {
+  const l = new THREE.DirectionalLight(a[0], 4);
+  l.position.set(a[1], a[2], a[3]);
+  scene.add(l);
+});
+const mat = new THREE.MeshPhysicalMaterial({
+  color: 0xdce4da, metalness: .75, roughness: .2,
+  emissive: 0x17412b, emissiveIntensity: .8
+});
+setEmissive = () => { mat.emissiveIntensity = plasmaOn ? .75 : .12; };
+new STLLoader().load('/public/models/radiotransistor.stl', z => {
+  z.center();
+  const b = new THREE.Box3().setFromBufferAttribute(z.getAttribute('position'));
+  const v = b.getSize(new THREE.Vector3());
+  const q = 4.2 / Math.max(v.x, v.y, v.z);
+  z.scale(q, q, q);
+  g.add(new THREE.Mesh(z, mat));
+  g.add(new THREE.Mesh(z, new THREE.MeshBasicMaterial({ color: 0x7dffad, wireframe: true, transparent: true, opacity: .12 })));
+});
+let mx = 0, my = 0;
+el.addEventListener('pointermove', e => {
+  const r = el.getBoundingClientRect();
+  mx = (e.clientX - r.left) / r.width - .5;
+  my = (e.clientY - r.top) / r.height - .5;
+});
+const resize = () => {
+  ren.setSize(el.clientWidth, el.clientHeight);
+  cam.aspect = el.clientWidth / Math.max(1, el.clientHeight);
+  cam.updateProjectionMatrix();
+};
+new ResizeObserver(resize).observe(el);
+resize();
+const clock = new THREE.Clock();
+(function tick() {
+  const t = clock.getElapsedTime();
+  const r = stage.getBoundingClientRect();
+  const p = Math.max(0, Math.min(1, -r.top / Math.max(1, r.height - innerHeight)));
+  const wave = Math.sin(p * Math.PI);
+  const scale = 1 + p * .28 - wave * .08;
+  g.rotation.y += (-.4 + p * Math.PI * 2.15 + mx * .32 - g.rotation.y) * .045;
+  g.rotation.x += (-.3 + Math.sin(p * Math.PI * 2) * .55 + my * .18 - g.rotation.x) * .045;
+  g.rotation.z += (Math.sin(p * Math.PI * 3) * .16 - g.rotation.z) * .04;
+  g.scale.lerp(new THREE.Vector3(scale, scale, scale), .045);
+  g.position.x += (Math.sin(p * Math.PI * 2) * 1.25 - g.position.x) * .04;
+  g.position.y += (Math.sin(t) * .06 + wave * .28 - g.position.y) * .04;
+  cam.position.z += ((7 - wave * 2.4 + p * .8) - cam.position.z) * .04;
+  if (plasmaOn) mat.emissiveIntensity = .75 + wave * 1.8;
+  stage.style.setProperty('--progress', String(p));
+  ren.render(scene, cam);
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
 </html>
